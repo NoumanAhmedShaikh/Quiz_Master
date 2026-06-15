@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <section class="main">
+        <nav>
+            <img src="img/Gemini_Generated_Image_l33o6pl33o6pl33o-removebg-preview.png" alt="Image not found"
+                width="240px" height="140px">
+            <p><b>Quiz <span>Master</span></b></p>
+        </nav>
+
+        <div id="empt" class="empt">
+            <div class="close"><button><b>x</b></button></div>
+            <div class="text">
+                <b>
+                    Please Select any of the given option to move to next Question!!
+                </b>
+            </div>
+        </div>
+        <div id="wrg" class="wrg">
+            <div class="close"><button><b>x</b></button></div>
+            <div class="text">
+                <b>Wrong Answar!!</b>
+            </div>
+        </div>
+        <div id="crt" class="crt">
+            <div class="close"><button><b>x</b></button></div>
+            <div class="text">
+                <b>Correct Answar!!</b>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="timer" id="timer">
+            </div>
+            <div class="col">
+                <h3 id="questionBox">
+                </h3>
+            </div>
+            <div class="col box">
+                <input name="option" type="radio" id="first" value="a" required>
+                <label for="first"></label>
+            </div>
+            <div class="col box">
+                <input name="option" type="radio" id="second" value="b" required>
+                <label for="second"></label>
+            </div>
+            <div class="col box">
+                <input name="option" type="radio" id="third" value="c" required>
+                <label for="third"></label>
+            </div>
+            <div class="col box">
+                <input name="option" type="radio" id="fourth" value="d" required>
+                <label for="fourth"></label>
+            </div>
+            <button id="submit">Submit</button>
+        </div>
+
+    </section>
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,150 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100&display=swap');
+
+.main {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+nav {
+    width: 100%;
+    height: 20vh;
+    position: absolute;
+    top: 0%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 10px 5px 5px gray;
+}
+
+nav p {
+    font-size: 42px;
+    color: orange;
+    font-weight: 420;
+}
+
+nav p span {
+    font-size: xxx-large;
+    color: blue;
+    font-weight: 800;
+}
+
+.container {
+    width: 45rem;
+    box-shadow: 0px 0px 5px grey;
+    display: flex;
+    border-radius: 10px;
+    overflow: hidden;
+    flex-direction: column;
+}
+
+.col {
+    text-align: justify;
+    padding: 15px;
+    width: 95%;
+    cursor: pointer;
+}
+
+#submit {
+    width: 100%;
+    background-color: white;
+    transition: 0.5s;
+    font-weight: 700;
+    color: green;
+    outline: none;
+    border: none;
+    font-size: 25px;
+    display: block;
+    padding: 10px;
+    cursor: pointer;
+}
+
+#submit:hover {
+    background-color: green;
+    color: white;
+}
+
+.box {
+    box-shadow: 0px -1px 1px grey;
+    width: 100%;
+    cursor: pointer;
+}
+
+.empt {
+    background-color: rgba(255, 0, 0, 0.76);
+    opacity: 100;
+    border: none;
+    width: 600px;
+    height: 100px;
+    padding: 2px 2px;
+    border-radius: 18px;
+    margin-bottom: 20px;
+    display: none;
+}
+
+.close {
+    padding: 6px 8px;
+    color: #fff;
+}
+
+.close button {
+    padding: 2px 4px;
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+    color: #fff;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.close button:hover {
+    color: red;
+}
+
+.wrg {
+    background-color: rgba(255, 0, 0, 0.76);
+    opacity: 100;
+    border: none;
+    width: 600px;
+    height: 100px;
+    padding: 2px 2px;
+    border-radius: 18px;
+    margin-bottom: 20px;
+    display: none;
+}
+
+.crt {
+    background-color: rgba(157, 255, 9, 0.918);
+    opacity: 100;
+    border: none;
+    width: 600px;
+    height: 100px;
+    padding: 2px 2px;
+    border-radius: 18px;
+    margin-bottom: 20px;
+    display: none;
+}
+
+.text {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+}
+
+.timer {
+    padding: 12px 8px;
+    font-weight: 680;
+    display: flex;
+    justify-content: end;
+}
