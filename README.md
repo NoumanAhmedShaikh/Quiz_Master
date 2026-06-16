@@ -105,4 +105,4 @@ Example:
 Developed as a front-end quiz application using HTML, CSS, JavaScript, and jQuery.
 
 ---
-**Happy Learning! **
+**Nouman Ahmed**
